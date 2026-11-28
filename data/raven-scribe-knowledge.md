@@ -158,9 +158,11 @@ Unless otherwise stated, Hexwerks Studios STL files are for personal tabletop us
 
 Discord: https://discord.gg/AYHMBYaMqc
 
-Facebook: https://www.facebook.com/HexwerksStudios
+Facebook: https://www.facebook.com/share/1GFVj7dBUQ/?mibextid=wwXIfr
 
 Instagram: https://www.instagram.com/hexwerks.studios/
+
+TikTok: https://www.tiktok.com/@hexwerks.studios
 
 Reddit: https://www.reddit.com/user/Hexwerksstudios/
 

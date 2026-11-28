@@ -29,7 +29,7 @@
       {
         name: "Facebook",
         label: "Facebook",
-        href: "https://www.facebook.com/HexwerksStudios",
+        href: "https://www.facebook.com/share/1GFVj7dBUQ/?mibextid=wwXIfr",
         ariaLabel: "Hexwerks Studios on Facebook"
       },
       {
@@ -37,6 +37,12 @@
         label: "Instagram",
         href: "https://www.instagram.com/hexwerks.studios/",
         ariaLabel: "Hexwerks Studios on Instagram"
+      },
+      {
+        name: "TikTok",
+        label: "TikTok",
+        href: "https://www.tiktok.com/@hexwerks.studios",
+        ariaLabel: "Hexwerks Studios on TikTok"
       },
       {
         name: "Reddit",
