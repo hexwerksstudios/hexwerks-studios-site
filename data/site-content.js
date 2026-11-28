@@ -54,44 +54,32 @@
         href: "/systems/hexflight/",
         category: "Aircraft system",
         prominence: "primary",
-        image: "/images/death-spiral/hexflight-aircraft-closeup.webp",
-        imageAlt: "Painted green and red HexFlight prototype aircraft on HexAxis prototype stands above the Death Spiral battlefield",
+        image: "/images/death-spiral/open-table-flight-stands.webp",
+        imageAlt: "Painted WWI aircraft on the current upright flight stands at different heights",
         sortOrder: 1
       },
       {
         name: "HexAxis",
         slug: "hexaxis",
-        summary: "An articulated printable flight-stand system for aircraft position, attitude, and table reference.",
+        summary: "Flight stands for miniatures on the open table. Paper aircraft tokens can be used without stands.",
         status: "Prototype",
         href: "/systems/hexaxis/",
         category: "Flight stand system",
         prominence: "primary",
-        image: "/images/death-spiral/hexaxis-prototype-detail.webp",
-        imageAlt: "Grey HexAxis prototype flight stand holding a printed aircraft above a faceted base",
+        image: "/images/death-spiral/open-table-flight-stands.webp",
+        imageAlt: "Painted WWI aircraft on the current upright flight stands at different heights",
         sortOrder: 2
-      },
-      {
-        name: "Death Spiral Battlefield",
-        slug: "modular-battlefield",
-        summary: "A modular printed battlefield designed to place the dogfight over a physical WWI environment.",
-        status: "In development",
-        href: "/systems/modular-battlefield/",
-        category: "WWI battlefield set",
-        prominence: "secondary",
-        image: "/images/death-spiral/hexlink-battlefield-overview.webp",
-        imageAlt: "Painted modular Death Spiral Battlefield sections with craters, trenches, and hex spaces",
-        sortOrder: 3
       },
       {
         name: "Printable Accessories",
         slug: "accessories",
-        summary: "Pilot cards, aircraft cards, mission tools, markers, and other tabletop support components.",
+        summary: "Aircraft dashboards, paper aircraft tokens, and Movement Gauges.",
         status: "In development",
         href: "/systems/accessories/",
         category: "Table support",
         prominence: "secondary",
-        image: "/images/death-spiral/death-spiral-flight-test.webp",
-        imageAlt: "Painted WWI aircraft and numbered flight stands positioned on the printed Death Spiral Battlefield during a prototype test",
+        image: "/images/death-spiral/open-table-movement-gauge.webp",
+        imageAlt: "Overhead view of the Movement Gauge beside two aircraft bases on the open table",
         sortOrder: 4
       }
     ],
@@ -99,11 +87,11 @@
       {
         name: "Death Spiral",
         slug: "death-spiral",
-        summary: "Fast, character-driven WWI air combat supported by a connected printable tabletop ecosystem.",
+        summary: "Fast, character-driven WWI air combat played on an open tabletop with miniatures or paper aircraft tokens.",
         status: "Flagship in development",
         href: "/death-spiral/",
-        image: "/images/death-spiral/death-spiral-primary.webp",
-        imageAlt: "Death Spiral graphic showing painted WWI aircraft on HexAxis stands above the Death Spiral Battlefield",
+        image: "/images/death-spiral/open-table-formations.webp",
+        imageAlt: "Two groups of painted WWI aircraft miniatures facing one another on a flat scenic mat",
         featured: true,
         sortOrder: 1
       },
@@ -187,11 +175,11 @@
         title: "Building Death Spiral",
         slug: "building-death-spiral",
         category: "Studio Note",
-        summary: "Why the game, aircraft, flight stands, battlefield, and table tools are being developed as one connected system.",
+        summary: "The project’s beginnings, publishing news, and why open-table play is now the main way to fly.",
         href: "/development/building-death-spiral/",
         status: "Foundation note",
-        image: "/images/death-spiral/death-spiral-prototype-workbench.webp",
-        imageAlt: "Early Death Spiral aircraft and stand prototypes arranged on a workshop table",
+        image: "/images/death-spiral/open-table-overhead.webp",
+        imageAlt: "Overhead view of opposing WWI aircraft miniatures on a gridless play surface",
         sortOrder: 1
       },
       {
@@ -201,20 +189,9 @@
         summary: "A working design brief for aircraft that read clearly, survive repeated handling, and belong on the table.",
         href: "/systems/hexflight/#design-principles",
         status: "Design brief",
-        image: "/images/death-spiral/hexflight-aircraft-closeup.webp",
-        imageAlt: "Painted green and red WWI aircraft on HexAxis stands above a hex battlefield",
+        image: "/images/death-spiral/open-table-flight-stands.webp",
+        imageAlt: "Painted WWI aircraft on the current upright flight stands at different heights",
         sortOrder: 2
-      },
-      {
-        title: "Building the Death Spiral Battlefield",
-        slug: "printable-battlefield",
-        category: "Battlefield Development",
-        summary: "Developing the printed WWI battlefield beneath the aircraft, stands, and missions of Death Spiral.",
-        href: "/systems/modular-battlefield/",
-        status: "Development overview",
-        image: "/images/death-spiral/hexlink-battlefield-overview.webp",
-        imageAlt: "Painted Death Spiral Battlefield sections with craters, trenches, and hex spaces",
-        sortOrder: 3
       }
     ]
   };
