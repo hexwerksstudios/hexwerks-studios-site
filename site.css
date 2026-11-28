@@ -348,7 +348,7 @@ body.nav-open {
   inset: 0;
   z-index: -2;
   content: "";
-  background-image: url("images/death-spiral/death-spiral-primary.webp");
+  background-image: url("images/death-spiral/open-table-formations.webp");
   background-position: right center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -1284,4 +1284,18 @@ body.nav-open {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+/* Publisher announcement: show the full cover without cropping its title or marks. */
+.current-rulebook-cover {
+  justify-self: center;
+  align-self: center;
+  margin: 0;
+  width: min(100%, 340px);
+}
+.current-rulebook-cover img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
