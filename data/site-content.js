@@ -135,12 +135,13 @@
         sortOrder: 4
       }
     ],
-    // Verified physical listings, not a live inventory feed. Product photos and
-    // current sales details belong to eBay; existing site photos show prototypes.
+    // Verified physical listings with photos from our eBay store, not a live inventory feed.
     aircraft: [
       {
         name: "Fokker Dr.I",
         slug: "fokker-dr-i",
+        image: "/images/death-spiral/listing-fokker-dr-i.webp",
+        imageAlt: "Fokker Dr.I resin miniature from the eBay listing",
         scale: "1/144",
         format: "Physical resin miniature",
         status: "Listed on eBay",
@@ -150,6 +151,8 @@
       {
         name: "Fokker D.VII",
         slug: "fokker-d-vii",
+        image: "/images/death-spiral/listing-fokker-d-vii.webp",
+        imageAlt: "Fokker D.VII resin miniature from the eBay listing",
         scale: "1/144",
         format: "Physical resin miniature",
         status: "Listed on eBay",
@@ -159,6 +162,8 @@
       {
         name: "Albatros D.Va",
         slug: "albatros-d-va",
+        image: "/images/death-spiral/listing-albatros-d-va.webp",
+        imageAlt: "Albatros D.Va resin miniature from the eBay listing",
         scale: "1/144",
         format: "Physical resin miniature",
         status: "Listed on eBay",
@@ -168,6 +173,8 @@
       {
         name: "Pfalz D.III",
         slug: "pfalz-d-iii",
+        image: "/images/death-spiral/listing-pfalz-d-iii.webp",
+        imageAlt: "Pfalz D.III resin miniature from the eBay listing",
         scale: "1/144",
         format: "Physical resin miniature",
         status: "Listed on eBay",

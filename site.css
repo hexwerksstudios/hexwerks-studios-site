@@ -594,8 +594,35 @@ body.nav-open {
   background: var(--site-surface);
 }
 
+.aircraft-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.aircraft-card-heading > div {
+  min-width: 0;
+}
+
+.aircraft-card-photo {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(58px, 6vw, 80px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border: 1px solid var(--site-line);
+  border-radius: 2px;
+  background: #f3f3f3;
+}
+
+.aircraft-card-heading h3 {
+  margin-bottom: 4px;
+}
+
 .aircraft-card p {
-  margin: 0 0 24px;
+  margin: 0;
 }
 
 .aircraft-grid .editorial-empty {
@@ -1078,6 +1105,10 @@ body.nav-open {
 }
 
 @media (max-width: 720px) {
+  .aircraft-card-photo {
+    width: clamp(64px, 19vw, 80px);
+  }
+
   :root {
     --site-header-height: 66px;
     --site-space-7: 58px;

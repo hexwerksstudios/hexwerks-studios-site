@@ -175,9 +175,12 @@
 
     container.innerHTML = content.aircraft.map(function (aircraft) {
       return "<article class=\"aircraft-card\">" +
-        "<span class=\"eyebrow\">" + escapeHtml(aircraft.scale) + " scale</span>" +
+        "<div class=\"aircraft-card-heading\">" +
+        (aircraft.image ? "<img class=\"aircraft-card-photo\" src=\"" + escapeHtml(aircraft.image) +
+          "\" alt=\"" + escapeHtml(aircraft.imageAlt || "") + "\" width=\"80\" height=\"80\" loading=\"lazy\" decoding=\"async\">" : "") +
+        "<div><span class=\"eyebrow\">" + escapeHtml(aircraft.scale) + " scale</span>" +
         "<h3>" + escapeHtml(aircraft.name) + "</h3>" +
-        "<p>" + escapeHtml(aircraft.format) + "</p>" +
+        "<p>" + escapeHtml(aircraft.format) + "</p></div></div>" +
         "<div class=\"card-foot\"><span class=\"status-badge\">" + escapeHtml(aircraft.status) + "</span>" +
         "<a class=\"text-link\" href=\"" + escapeHtml(aircraft.href) + "\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Visit the eBay store for " + escapeHtml(aircraft.name) + " (opens in a new tab)\">Visit eBay store <span aria-hidden=\"true\">&rarr;</span></a></div>" +
       "</article>";
