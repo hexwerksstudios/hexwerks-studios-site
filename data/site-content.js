@@ -107,8 +107,8 @@
         summary: "An alternate-history World War I miniatures game where armored walkers fight alongside infantry.",
         status: "In development",
         href: "/hell-below.html",
-        image: "/images/hell-below/walker-cover.webp",
-        imageAlt: "Hell Below cover art showing a Terrier walker advancing alongside infantry",
+        image: "/images/hell-below/tabletop-walker-cover.webp",
+        imageAlt: "Painted Terrier walker miniature on muddy trench terrain",
         featured: false,
         sortOrder: 2
       },

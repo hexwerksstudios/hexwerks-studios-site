@@ -770,6 +770,11 @@ body.nav-open {
   transition: transform 180ms ease;
 }
 
+.game-card-image img[src$="/tabletop-walker-cover.webp"] {
+  object-fit: cover;
+  object-position: 54% center;
+}
+
 .game-card:hover .game-card-image img {
   transform: scale(1.015);
 }
