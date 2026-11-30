@@ -20,7 +20,7 @@
     if (href === "/") {
       return path === "/" || path === "/index.html";
     }
-    if (href === "/games/" && ["/black-oaths.html", "/einvigi.html", "/oaths-and-banners.html"].indexOf(path) !== -1) {
+    if (href === "/games/" && ["/black-oaths.html", "/einvigi.html", "/oaths-and-banners.html", "/hell-below.html"].indexOf(path) !== -1) {
       return true;
     }
     return path.indexOf(href) === 0;

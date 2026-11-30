@@ -102,6 +102,17 @@
         sortOrder: 1
       },
       {
+        name: "Hell Below",
+        slug: "hell-below",
+        summary: "An alternate-history World War I miniatures game where armored walkers fight alongside infantry.",
+        status: "In development",
+        href: "/hell-below.html",
+        image: "/images/hell-below/walker-cover.webp",
+        imageAlt: "Hell Below cover art showing a Terrier walker advancing alongside infantry",
+        featured: false,
+        sortOrder: 2
+      },
+      {
         name: "Black Oaths",
         slug: "black-oaths",
         summary: "A grim Viking Age skirmish game of oath-bound warbands, blood debt, relics, and broken faith.",
@@ -110,7 +121,7 @@
         image: "/images/black-oaths/black-oaths-featured-cover.jpg",
         imageAlt: "Black Oaths cover with a dark winged figure standing above a mound of skulls",
         featured: false,
-        sortOrder: 2
+        sortOrder: 3
       },
       {
         name: "EINV\u00cdGI",
@@ -120,17 +131,6 @@
         href: "/einvigi.html",
         image: "/images/einvigi/einvigi-cover.webp",
         imageAlt: "EINVIGI cover showing two Norse fighters facing each other among runestones",
-        featured: false,
-        sortOrder: 3
-      },
-      {
-        name: "Oaths & Banners",
-        slug: "oaths-and-banners",
-        summary: "A Dark Age warband game of shieldwalls, banners, leadership, and hard battlefield choices.",
-        status: "Core rules in draft",
-        href: "/oaths-and-banners.html",
-        image: "/images/oaths-and-banners/oaths-banners-warband.jpg",
-        imageAlt: "Painted Oaths and Banners warband assembled on the tabletop",
         featured: false,
         sortOrder: 4
       }
