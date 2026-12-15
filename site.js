@@ -49,10 +49,10 @@
       "<nav class=\"site-nav\" aria-label=\"Primary navigation\">" +
         "<a class=\"site-brand\" href=\"/\" aria-label=\"Hexwerks Studios home\">" +
           "<img src=\"/IMG_2698.jpeg\" width=\"48\" height=\"48\" alt=\"\">" +
-          "<span><strong>Hexwerks Studios</strong><small>Games. Systems. Physical worlds.</small></span>" +
+          "<span><strong>Hexwerks <em>Studios</em></strong><small>Games. Systems. Physical worlds.</small></span>" +
         "</a>" +
         "<button class=\"nav-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"primary-menu\" aria-label=\"Open navigation\">" +
-          "<span></span><span></span><span></span>" +
+          "<strong aria-hidden=\"true\">MENU</strong><span class=\"nav-toggle-icon\" aria-hidden=\"true\"></span>" +
         "</button>" +
         "<div class=\"site-nav-links\" id=\"primary-menu\">" + navigationLinks() + "</div>" +
       "</nav>";
@@ -83,7 +83,7 @@
     });
 
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") {
+      if (event.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
         closeMenu();
         button.focus();
       }
