@@ -1,0 +1,149 @@
+/* Shared studio treatment. Page-specific artwork and the homepage composition stay in their own styles. */
+@font-face {
+  font-family: "Hexwerks Oswald";
+  src: url("/fonts/oswald-bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --studio-ink: #141d25;
+  --studio-dark: #19242d;
+  --studio-gunmetal: #23303b;
+  --studio-raised: #2d3c47;
+  --studio-pearl: #f1e8d4;
+  --studio-copy: #c7d0d7;
+  --studio-accent: #f35d49;
+  --studio-warm: #ffb891;
+  --studio-rule: #566470;
+  --studio-display: "Hexwerks Oswald", "Arial Narrow", system-ui, sans-serif;
+  --site-bg: var(--studio-gunmetal);
+  --site-bg-deep: var(--studio-dark);
+  --site-surface: var(--studio-dark);
+  --site-surface-raised: var(--studio-raised);
+  --site-paper: var(--studio-pearl);
+  --site-paper-soft: var(--studio-copy);
+  --site-paper-dim: #a9b7c2;
+  --site-brass: var(--studio-accent);
+  --site-brass-light: var(--studio-warm);
+  --site-red: var(--studio-accent);
+  --site-line: #9eb0bf48;
+  --site-line-strong: #a9bbc170;
+  --bg: var(--studio-gunmetal);
+  --ink: var(--studio-pearl);
+  --muted: var(--studio-copy);
+  --soft: #a9b7c2;
+  --panel: #19242dec;
+  --panel-solid: var(--studio-dark);
+  --accent: var(--studio-warm);
+  --blood: var(--studio-accent);
+}
+body {
+  color: var(--studio-pearl);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(145deg, #2d3b45, #1a2630 78%);
+}
+.site-redesign {
+  background: linear-gradient(145deg, #293944, #1c2933 75%);
+}
+.topbar, .site-header {
+  background: #151f27fa;
+  border-bottom: 2px solid #b44237;
+}
+.site-brand strong, .site-footer h2 {
+  font-family: var(--studio-display);
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+.site-brand strong { font-size: 1.12rem; }
+.site-footer { background: var(--studio-ink); }
+.site-redesign :is(h1, h2, h3, h4), body:not(.site-redesign) :is(main, .hero) :is(h1, h2, h3, h4) {
+  font-family: var(--studio-display);
+  font-weight: 700;
+  letter-spacing: 0.012em;
+  overflow-wrap: break-word;
+}
+.site-redesign .page-hero h1 {
+  max-width: 17ch;
+  font-size: clamp(2.9rem, 6.2vw, 5.5rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.site-redesign .page-hero h1.studio-wordmark { max-width: 445px; }
+.studio-wordmark img { display: block; width: 100%; height: auto; }
+.site-redesign .section-heading h2, .site-redesign .callout-band h2 {
+  max-width: 27ch;
+}
+body:not(.site-redesign) .hero h1 { text-transform: uppercase; }
+.home-v38 .home-title { max-width: 25rem; }
+.eyebrow, .site-redesign .eyebrow, .masthead-kicker {
+  color: var(--studio-warm);
+  font-family: ui-monospace, Consolas, monospace;
+  letter-spacing: 0.1em;
+}
+.site-redesign .hero-deck { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.page-hero {
+  background:
+    linear-gradient(120deg, #252f38ea, #111b24fa),
+    url("/images/death-spiral/homepage-grain.webp");
+  border-bottom: 3px solid var(--studio-accent);
+}
+body:not(.site-redesign) .hero { border-bottom: 3px solid var(--studio-accent); }
+.page-hero-media img, .current-rulebook-cover {
+  border-top: 3px solid var(--studio-accent);
+}
+.site-section-dark {
+  background: linear-gradient(128deg, #1b2831, #222f3b);
+}
+.callout-band {
+  background: linear-gradient(120deg, #2d3b44, #202d37);
+}
+.site-redesign .site-section-paper {
+  --site-paper: #171e25;
+  --site-paper-soft: #34404b;
+  --site-paper-dim: #44545e;
+  --studio-warm: #763229;
+}
+.site-redesign :is(.game-card, .system-card, .aircraft-card, .development-card) {
+  border-top: 2px solid #b7463d;
+  background-color: var(--studio-dark);
+}
+.site-redesign .button-primary, body:not(.site-redesign) .button-primary, body:not(.site-redesign) .btn-primary {
+  color: #131a20;
+  background: var(--studio-accent);
+  border-color: var(--studio-accent);
+  border-radius: 0;
+  font-family: var(--studio-display);
+  font-size: 1.06rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+}
+.site-redesign .button-primary:hover, body:not(.site-redesign) .button-primary:hover, body:not(.site-redesign) .btn-primary:hover {
+  color: #131a20;
+  background: #ff806b;
+  border-color: #ff806b;
+}
+.site-redesign .button-secondary, body:not(.site-redesign) .button-secondary, body:not(.site-redesign) .btn-secondary {
+  border-color: #96a3ac;
+  background: #17232d;
+  color: var(--studio-pearl);
+}
+.site-redesign .button-secondary:hover { border-color: var(--studio-accent); }
+@media(max-width: 760px) {
+  .site-redesign .page-hero h1 { font-size: clamp(2.5rem, 11vw, 3.9rem); }
+  .studio-wordmark { width: min(100%, 390px); }
+  .site-redesign .page-hero-grid { gap: 28px; }
+}
+/* Legacy sections use .button.primary rather than the newer .button-primary. */
+body:not(.site-redesign) .button.primary {
+  background: var(--studio-accent);
+  border-color: var(--studio-accent);
+  color: #131a20;
+  font-family: var(--studio-display);
+  font-size: 1.06rem;
+  letter-spacing: 0.035em;
+}
+body:not(.site-redesign) .button.primary:is(:hover,:focus-visible) {
+  background: #ff806b;
+  border-color: #ff806b;
+}
