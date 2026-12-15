@@ -1,0 +1,109 @@
+@font-face {
+  font-family: "Hexwerks Oswald";
+  src: url("/fonts/oswald-bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+.home-v38 {
+  --home-slate: #1c2833;
+  --home-light: #f1e8d4;
+  --home-muted: #c6ced3;
+  --home-accent: #f35d49;
+  --home-kicker: #f5ae81;
+  color: var(--home-light);
+  background-color: var(--home-slate);
+}
+.home-v38 .topbar { border-bottom: 2px solid #b44237; }
+.home-v38 .flagship-hero {
+  min-height: clamp(510px, 60vw, 650px);
+  overflow: hidden;
+  background: linear-gradient(175deg, #263441, #121c24);
+  border-bottom: 4px solid var(--home-accent);
+}
+.home-v38 .flagship-hero::before { content: none; }
+.home-v38 .flagship-hero::after {
+  z-index: -1;
+  background: linear-gradient(90deg, #202d39 16%, #202d39 28%, #202d39ba 42%, #202d390a 67%, transparent 86%);
+}
+.home-dawn { position: absolute; inset: 0 0 0 28%; z-index: -2; overflow: hidden; }
+.home-dawn img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 37%; }
+.home-v38 .flagship-hero-content { max-width: 31rem; padding-block: clamp(48px, 6vw, 94px); }
+.home-v38 .flagship-label, .home-kicker {
+  display: block;
+  margin: 0 0 14px;
+  padding: 0;
+  background: none;
+  color: var(--home-kicker);
+  font: 700 0.75rem/1.4 ui-monospace, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.home-v38 .flagship-label::before { display: block; width: 38px; margin-bottom: 11px; }
+.home-v38 .home-title { margin: 0 0 25px; }
+.home-title img { display: block; width: 100%; height: auto; }
+.home-v38 .hero-deck { max-width: 23rem; color: var(--home-light); font: 1.125rem/1.55 system-ui, sans-serif; }
+.home-v38 .flagship-hero .button-row { margin-top: 22px; }
+.home-action {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 9px 27px 10px 16px;
+  color: #15191c;
+  font: 700 1.08rem/1.1 "Hexwerks Oswald", system-ui, sans-serif;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.home-action:visited { color: #15191c; }
+.home-action::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--home-accent);
+  clip-path: polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);
+  content: "";
+}
+.home-action:hover::before { background: #ff806b; }
+.home-action:focus-visible { outline: 2px solid var(--home-light); outline-offset: 4px; }
+.home-hangar {
+  background: linear-gradient(110deg, #34434bea, #202c36ed), url("/images/death-spiral/homepage-grain.webp");
+  padding: clamp(36px, 5vw, 74px) 0;
+  border-bottom: 1px solid #66717a;
+}
+.home-hangar-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(22px, 5vw, 80px); }
+.home-hangar h2 {
+  margin: 0;
+  font: 700 clamp(2.4rem, 5.4vw, 4.25rem)/1.03 "Hexwerks Oswald", system-ui, sans-serif;
+  text-transform: uppercase;
+}
+.home-hangar p { margin: 16px 0 20px; color: var(--home-muted); }
+.home-workbench-photo {
+  margin: 0;
+  min-width: 0;
+  padding: 6px;
+  background: #111b24;
+  border: 1px solid #63717c;
+  border-top: 3px solid var(--home-accent);
+}
+.home-workbench-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1.8; object-fit: cover; object-position: 50% 49%; }
+.home-workbench-photo figcaption { padding: 9px 6px 4px; color: var(--home-muted); font: 0.7rem/1.45 ui-monospace, monospace; letter-spacing: 0.08em; text-transform: uppercase; }
+.home-v38 .home-studio-news { background: #222e38; }
+@media (min-width: 761px) and (max-width: 1010px) {
+  .home-v38 .flagship-hero-content { max-width: 45vw; }
+}
+@media (max-width: 760px) {
+  .home-v38 .flagship-hero { display: block; min-height: 0; }
+  .home-v38 .flagship-hero::after { background: linear-gradient(180deg,transparent 25%,#202d390d 38%,#202d39 70%); }
+  .home-dawn { inset: 0 0 auto; height: clamp(235px, 76vw, 415px); mask-image: linear-gradient(#000 63%, transparent 100%); }
+  .home-dawn img { object-position: center 34%; }
+  .home-v38 .flagship-hero-content { padding: clamp(180px, 56vw, 330px) 0 25px; }
+  .home-v38 .flagship-label { margin-bottom: 7px; }
+  .home-v38 .flagship-label::before { display: none; }
+  .home-v38 .home-title { margin: 0 0 10px; max-width: 500px; }
+  .home-v38 .hero-deck { font-size: 1rem; }
+  .home-v38 .flagship-hero .button-row { margin-top: 14px; }
+  .home-hangar-grid { grid-template-columns: 1fr; }
+  .home-workbench-photo img { aspect-ratio: 1.57; }
+}
