@@ -39,6 +39,12 @@
         ariaLabel: "Hexwerks Studios on Instagram"
       },
       {
+        name: "YouTube",
+        label: "YouTube",
+        href: "https://www.youtube.com/@HexwerksStudios",
+        ariaLabel: "Hexwerks Studios on YouTube"
+      },
+      {
         name: "TikTok",
         label: "TikTok",
         href: "https://www.tiktok.com/@hexwerks.studios",
