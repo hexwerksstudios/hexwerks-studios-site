@@ -123,8 +123,11 @@
     container.innerHTML = content.systems.map(function (item, index) {
       var number = String(index + 1).padStart(2, "0");
       var prominence = item.prominence === "primary" ? " system-card-primary" : " system-card-secondary";
-      var media = item.image ?
-        "<div class=\"system-card-media\"><img src=\"" + item.image + "\" alt=\"" + escapeHtml(item.imageAlt || item.name) + "\" loading=\"lazy\"></div>" : "";
+      var useHomepageImage = container.dataset.componentGallery === "homepage" && item.homepageImage;
+      var image = useHomepageImage ? item.homepageImage : item.image;
+      var imageAlt = useHomepageImage ? item.homepageImageAlt : item.imageAlt;
+      var media = image ?
+        "<div class=\"system-card-media\"><img src=\"" + image + "\" alt=\"" + escapeHtml(imageAlt || item.name) + "\" loading=\"lazy\"></div>" : "";
       return "<article class=\"system-card" + prominence + "\">" +
         "<div class=\"system-card-index\">" + number + "</div>" +
         media +

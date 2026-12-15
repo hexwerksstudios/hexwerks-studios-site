@@ -62,6 +62,8 @@
         prominence: "primary",
         image: "/images/death-spiral/open-table-flight-stands.webp",
         imageAlt: "Painted WWI aircraft on the current upright flight stands at different heights",
+        homepageImage: "/images/death-spiral/homepage-component-hexflight.webp",
+        homepageImageAlt: "Front three-quarter view of a painted biplane miniature in cream and red",
         sortOrder: 1
       },
       {
@@ -74,6 +76,8 @@
         prominence: "primary",
         image: "/images/death-spiral/open-table-flight-stands.webp",
         imageAlt: "Painted WWI aircraft on the current upright flight stands at different heights",
+        homepageImage: "/images/death-spiral/homepage-component-hexaxis.webp",
+        homepageImageAlt: "Aircraft on adjustable blue-gray flight stands with marked bases on the open tabletop",
         sortOrder: 2
       },
       {
