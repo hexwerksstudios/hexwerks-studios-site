@@ -6,17 +6,17 @@
   font-display: swap;
 }
 :root {
-  --studio-ink: #141d25;
-  --studio-dark: #19242d;
-  --studio-gunmetal: #23303b;
-  --studio-raised: #2d3c47;
+  --studio-ink: #080808;
+  --studio-dark: #101010;
+  --studio-black: #000000;
+  --studio-raised: #1a1a1a;
   --studio-pearl: #f1e8d4;
   --studio-copy: #c7d0d7;
   --studio-accent: #f35d49;
   --studio-warm: #ffb891;
   --studio-rule: #566470;
   --studio-display: "Hexwerks Oswald", "Arial Narrow", system-ui, sans-serif;
-  --site-bg: var(--studio-gunmetal);
+  --site-bg: var(--studio-black);
   --site-bg-deep: var(--studio-dark);
   --site-surface: var(--studio-dark);
   --site-surface-raised: var(--studio-raised);
@@ -28,11 +28,11 @@
   --site-red: var(--studio-accent);
   --site-line: #9eb0bf48;
   --site-line-strong: #a9bbc170;
-  --bg: var(--studio-gunmetal);
+  --bg: var(--studio-black);
   --ink: var(--studio-pearl);
   --muted: var(--studio-copy);
   --soft: #a9b7c2;
-  --panel: #19242dec;
+  --panel: #101010ec;
   --panel-solid: var(--studio-dark);
   --accent: var(--studio-warm);
   --blood: var(--studio-accent);
@@ -40,13 +40,13 @@
 body {
   color: var(--studio-pearl);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  background: linear-gradient(145deg, #2d3b45, #1a2630 78%);
+  background: #000;
 }
 .site-redesign {
-  background: linear-gradient(145deg, #293944, #1c2933 75%);
+  background: #000;
 }
 .topbar, .site-header {
-  background: #151f27fa;
+  background: #070707fa;
   border-bottom: 2px solid #b44237;
 }
 .site-brand strong, .site-footer h2 {
@@ -83,7 +83,7 @@ body:not(.site-redesign) .hero h1 { text-transform: uppercase; }
 .site-redesign .hero-deck { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
 .page-hero {
   background:
-    linear-gradient(120deg, #252f38ea, #111b24fa),
+    linear-gradient(120deg, #151515ea, #050505fa),
     url("/images/death-spiral/homepage-grain.webp");
   border-bottom: 3px solid var(--studio-accent);
 }
@@ -92,10 +92,10 @@ body:not(.site-redesign) .hero { border-bottom: 3px solid var(--studio-accent); 
   border-top: 3px solid var(--studio-accent);
 }
 .site-section-dark {
-  background: linear-gradient(128deg, #1b2831, #222f3b);
+  background: linear-gradient(128deg, #080808, #111111);
 }
 .callout-band {
-  background: linear-gradient(120deg, #2d3b44, #202d37);
+  background: linear-gradient(120deg, #171717, #0c0c0c);
 }
 .site-redesign .site-section-paper {
   --site-paper: #171e25;
@@ -125,7 +125,7 @@ body:not(.site-redesign) .hero { border-bottom: 3px solid var(--studio-accent); 
 }
 .site-redesign .button-secondary, body:not(.site-redesign) .button-secondary, body:not(.site-redesign) .btn-secondary {
   border-color: #96a3ac;
-  background: #17232d;
+  background: #121212;
   color: var(--studio-pearl);
 }
 .site-redesign .button-secondary:hover { border-color: var(--studio-accent); }
