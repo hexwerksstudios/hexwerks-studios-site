@@ -1,0 +1,17 @@
+.digital-preview { background: #050506; }
+.digital-hero { padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+.digital-layout { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.32fr); align-items: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.digital-copy .studio-wordmark img { display: block; width: min(100%, 430px); height: auto; }
+.digital-copy .studio-wordmark span { display: block; margin-top: .55rem; font-size: clamp(1.65rem, 3vw, 2.65rem); line-height: 1.12; }
+.digital-copy .digital-status { color: #f0bc97; font-size: .9rem; font-weight: 700; letter-spacing: .045em; }
+.digital-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.digital-frame { margin: 0; overflow: hidden; border: 1px solid #503632; background: #100f10; }
+.digital-frame a { display: block; }
+.digital-frame a:focus-visible { outline: 3px solid #f0bc97; outline-offset: -3px; }
+.digital-frame img { display: block; width: 100%; height: auto; }
+.digital-frame figcaption { display: grid; gap: .32rem; padding: .9rem 1rem 1rem; color: #d2c6c1; line-height: 1.5; }
+.digital-frame figcaption strong { color: #f6e9df; }
+.digital-follow { margin-top: 1.5rem; }
+@media (max-width: 780px) {
+  .digital-layout, .digital-gallery { grid-template-columns: minmax(0, 1fr); }
+}
