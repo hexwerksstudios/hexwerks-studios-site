@@ -29,3 +29,16 @@
   .hangar-controls p { min-height:0; }
   .hangar-card-text { padding:9px; gap:6px; }
 }
+
+/* Accessory showcase is independent of the aircraft search and version picker. */
+#hexaxis-accessories { scroll-margin-top:6rem; }
+.hangar-hero .hexaxis-jump { margin:14px 0 0; }
+.hexaxis-jump a, .hexaxis-credit a { color:#efad96; text-underline-offset:.19em; }
+.hexaxis-showcase { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(12px,1.8vw,20px); }
+.hexaxis-card-copy { padding:14px 16px 16px; border-top:1px solid #49322c; }
+.hexaxis-card-copy h3 { margin:4px 0 6px; font-size:clamp(1.15rem,1.7vw,1.45rem); }
+.hexaxis-card-copy p { margin:0; line-height:1.45; font-size:.94rem; }
+.hexaxis-card-copy .hexaxis-type { font-size:.73rem; letter-spacing:.12em; text-transform:uppercase; color:#df9c86; }
+.hexaxis-credit { margin:16px 0 0; font-size:.84rem; color:#c3b6a5; }
+@media (max-width:1060px) { .hexaxis-showcase { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:570px) { .hexaxis-showcase { grid-template-columns:1fr; } }
