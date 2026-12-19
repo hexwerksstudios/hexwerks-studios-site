@@ -6,18 +6,20 @@
 .hangar-hero-art figcaption span { color:#d46e5d; }
 #model-catalog, #printed-aircraft { scroll-margin-top:6rem; }
 .hangar-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; gap:16px; align-items:end; margin:0 0 20px; padding:16px; border:1px solid #51312a; background:#12100f; }
-.hangar-controls[hidden], .hangar-card[hidden] { display:none; }
+.hangar-controls[hidden], .hangar-card[hidden], .hangar-faction[hidden] { display:none; }
 .hangar-controls label { display:grid; gap:6px; color:#e8dac9; font-size:.87rem; }
 .hangar-controls :is(input,select) { min-width:0; width:100%; padding:8px 10px; min-height:44px; font:inherit; color:#f2e6d5; background:#080808; border:1px solid #765449; border-radius:3px; }
 .hangar-controls input::placeholder { color:#c0b1a1; }
 .hangar-controls p { margin:0; min-height:44px; display:grid; align-items:center; white-space:nowrap; color:#ddc9b8; font-size:.85rem; }
+.hangar-faction + .hangar-faction { margin-top:clamp(32px,6vw,72px); }
+.hangar-faction-title { margin:0 0 16px; padding:0 0 10px; border-bottom:1px solid #765449; color:#f2e6d5; font-size:clamp(1.45rem,3vw,2rem); }
 .hangar-models { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(10px,2vw,20px); }
 .hangar-card { background:#11100f; border:1px solid #49322c; min-width:0; }
 .hangar-render { display:block; background:radial-gradient(ellipse at center,#262523,#101010 72%); }
 .hangar-render:hover, .hangar-render:focus-visible { box-shadow:inset 0 0 0 2px #d67560; }
 .hangar-render img { display:block; width:100%; height:auto; }
 .hangar-card-text { display:flex; align-items:baseline; gap:10px; border-top:1px solid #49322c; padding:12px; }
-.hangar-card-text h3 { margin:0; font-size:clamp(.96rem,1.8vw,1.3rem); overflow-wrap:anywhere; }
+.hangar-card-text :is(h3,h4) { margin:0; font-size:clamp(.96rem,1.8vw,1.3rem); overflow-wrap:anywhere; }
 .hangar-number { color:#d89583; font:.76rem ui-monospace,monospace; }
 @media (max-width:780px) {
   .hangar-hero-grid { grid-template-columns:1fr; }

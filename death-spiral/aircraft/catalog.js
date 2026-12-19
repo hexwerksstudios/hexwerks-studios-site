@@ -3,6 +3,7 @@
   const variant = document.querySelector('#model-variant');
   const counter = document.querySelector('#model-count');
   const empty = document.querySelector('#model-empty');
+  const factions = [...document.querySelectorAll('.hangar-faction')];
   const cards = [...document.querySelectorAll('[data-model]')];
   if (!search || !variant || !counter || !empty || !cards.length) return;
   const key = name => name.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[^a-z0-9]/g, '');
@@ -12,6 +13,9 @@
     for (const card of cards) {
       card.hidden = !key(card.dataset.model).includes(query);
       if (!card.hidden) count++;
+    }
+    for (const faction of factions) {
+      faction.hidden = !faction.querySelector('[data-model]:not([hidden])');
     }
     counter.textContent = count === 1 ? '1 aircraft found' : count + ' aircraft';
     empty.hidden = count !== 0;
