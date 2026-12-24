@@ -45,11 +45,18 @@
 @media (max-width:1060px) { .hexaxis-showcase { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:570px) { .hexaxis-showcase { grid-template-columns:1fr; } }
 
-/* Fixed printed purchase link; the render selector never changes its destination. */
-.hangar-card[data-model] { display:flex; flex-direction:column; }
-.hangar-card[data-model][hidden] { display:none; }
-.hangar-buy { margin:auto 10px 10px; display:grid; gap:3px; padding:9px 7px; min-height:44px; text-align:center; border:1px solid #845749; border-radius:3px; background:#2c1815; color:#f3e2d1; text-decoration:none; line-height:1.25; }
-.hangar-buy strong { font-size:clamp(.78rem,1.3vw,.95rem); }
-.hangar-buy small { font-size:.72rem; color:#dfb5a5; }
-.hangar-buy:hover, .hangar-buy:focus-visible { background:#50251e; border-color:#d67560; color:#fff; outline:2px solid #d67560; outline-offset:1px; }
-@media (max-width:640px) { .hangar-buy { margin: auto 7px 7px; padding:8px 5px; } }
+/* Printed listing directory is independent of the master model gallery and its selector. */
+.printed-faction { padding:0; margin:24px 0 0; }
+.printed-faction + .printed-faction { margin-top:clamp(28px,4vw,48px); }
+.printed-catalog { grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.printed-card { padding:16px; }
+.printed-card .aircraft-card-heading { margin-bottom:12px; gap:12px; }
+.printed-card .aircraft-card-photo { width:84px; aspect-ratio:1; background:#191817; }
+.printed-card h4 { margin:0 0 3px; font-size:clamp(1rem,1.6vw,1.22rem); line-height:1.25; overflow-wrap:anywhere; }
+.printed-card .aircraft-card-heading p { font-size:.78rem; color:#cdbdac; }
+.printed-card .card-foot { padding-top:10px; gap:8px; }
+.printed-card .status-badge { font-size:.68rem; }
+.printed-card .text-link { min-height:44px; display:inline-flex; align-items:center; gap:4px; font-size:.84rem; }
+#printed-aircraft .button-row { margin-top:24px; }
+@media(max-width:900px) { .printed-catalog { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:620px) { .printed-catalog { grid-template-columns:1fr; gap:10px; } .printed-card { padding:12px; } }
