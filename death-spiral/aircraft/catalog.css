@@ -44,3 +44,12 @@
 .hexaxis-credit { margin:16px 0 0; font-size:.84rem; color:#c3b6a5; }
 @media (max-width:1060px) { .hexaxis-showcase { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:570px) { .hexaxis-showcase { grid-template-columns:1fr; } }
+
+/* Fixed printed purchase link; the render selector never changes its destination. */
+.hangar-card[data-model] { display:flex; flex-direction:column; }
+.hangar-card[data-model][hidden] { display:none; }
+.hangar-buy { margin:auto 10px 10px; display:grid; gap:3px; padding:9px 7px; min-height:44px; text-align:center; border:1px solid #845749; border-radius:3px; background:#2c1815; color:#f3e2d1; text-decoration:none; line-height:1.25; }
+.hangar-buy strong { font-size:clamp(.78rem,1.3vw,.95rem); }
+.hangar-buy small { font-size:.72rem; color:#dfb5a5; }
+.hangar-buy:hover, .hangar-buy:focus-visible { background:#50251e; border-color:#d67560; color:#fff; outline:2px solid #d67560; outline-offset:1px; }
+@media (max-width:640px) { .hangar-buy { margin: auto 7px 7px; padding:8px 5px; } }
