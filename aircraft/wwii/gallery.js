@@ -93,6 +93,41 @@ const renders={
     "144mag": "/images/wwii/development/kawasaki-ki-61-ib-tony-144mag-development.webp",
     "144peg": "/images/wwii/development/kawasaki-ki-61-ib-tony-144peg-development.webp",
     "200mag": "/images/wwii/development/kawasaki-ki-61-ib-tony-200mag-development.webp"
+  },
+  "m20": {
+    "144peg": "/images/wwii/development/focke-wulf-fw-190-a-8-144peg-v004-development.webp",
+    "144mag": "/images/wwii/development/focke-wulf-fw-190-a-8-144mag-v004-development.webp",
+    "200mag": "/images/wwii/development/focke-wulf-fw-190-a-8-200mag-v004-development.webp"
+  },
+  "m21": {
+    "144peg": "/images/wwii/development/messerschmitt-bf-110-c-4-144peg-v002-development.webp",
+    "144mag": "/images/wwii/development/messerschmitt-bf-110-c-4-144mag-v002-development.webp",
+    "200mag": "/images/wwii/development/messerschmitt-bf-110-c-4-200mag-v002-development.webp"
+  },
+  "m22": {
+    "144peg": "/images/wwii/development/messerschmitt-me-262-a-1a-144peg-v001-development.webp",
+    "144mag": "/images/wwii/development/messerschmitt-me-262-a-1a-144mag-v001-development.webp",
+    "200mag": "/images/wwii/development/messerschmitt-me-262-a-1a-200mag-v001-development.webp"
+  },
+  "m23": {
+    "144peg": "/images/wwii/development/macchi-c-202-folgore-144peg-v003-development.webp",
+    "144mag": "/images/wwii/development/macchi-c-202-folgore-144mag-v003-development.webp",
+    "200mag": "/images/wwii/development/macchi-c-202-folgore-200mag-v003-development.webp"
+  },
+  "m24": {
+    "144peg": "/images/wwii/development/macchi-c-205v-veltro-144peg-v001-development.webp",
+    "144mag": "/images/wwii/development/macchi-c-205v-veltro-144mag-v001-development.webp",
+    "200mag": "/images/wwii/development/macchi-c-205v-veltro-200mag-v001-development.webp"
+  },
+  "m25": {
+    "144peg": "/images/wwii/development/fiat-g-55-centauro-144peg-v001-development.webp",
+    "144mag": "/images/wwii/development/fiat-g-55-centauro-144mag-v001-development.webp",
+    "200mag": "/images/wwii/development/fiat-g-55-centauro-200mag-v001-development.webp"
+  },
+  "m26": {
+    "144peg": "/images/wwii/development/reggiane-re-2005-sagittario-144peg-v001-development.webp",
+    "144mag": "/images/wwii/development/reggiane-re-2005-sagittario-144mag-v001-development.webp",
+    "200mag": "/images/wwii/development/reggiane-re-2005-sagittario-200mag-v001-development.webp"
   }
 };
 const search=document.querySelector("#search"), sel=document.querySelector("#variant"), cards=[...document.querySelectorAll(".range-model")], groups=[...document.querySelectorAll(".range-faction")];
