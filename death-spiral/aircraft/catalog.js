@@ -24,8 +24,7 @@
     for (const card of cards) {
       const link = card.querySelector('.hangar-render');
       const path = link.getAttribute('data-' + variant.value);
-      if (!path || link.getAttribute('href') === path) continue;
-      link.href = path;
+      if (!path || link.querySelector('img').getAttribute('src') === path) continue;
       link.querySelector('img').src = path;
     }
   }
