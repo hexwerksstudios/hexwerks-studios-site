@@ -235,9 +235,9 @@ const renders={
     "200mag": "/images/wwii/catalog/curtiss-sb2c-4-helldiver-200mag-v003-718356c5-resin.webp"
   },
   "m48": {
-    "144peg": "/images/wwii/catalog/douglas-tbd-1-devastator-144peg-v002-4c2082a4-resin.webp",
-    "144mag": "/images/wwii/catalog/douglas-tbd-1-devastator-144mag-v002-78b79e71-resin.webp",
-    "200mag": "/images/wwii/catalog/douglas-tbd-1-devastator-200mag-v002-e26bbff1-resin.webp"
+    "144peg": "/images/wwii/catalog/douglas-tbd-1-devastator-144peg-v003-6bfe8259-resin.webp",
+    "144mag": "/images/wwii/catalog/douglas-tbd-1-devastator-144mag-v003-80f627c1-resin.webp",
+    "200mag": "/images/wwii/catalog/douglas-tbd-1-devastator-200mag-v003-96fa04ca-resin.webp"
   },
   "m49": {
     "144peg": "/images/wwii/catalog/kawanishi-n1k2-j-shiden-kai-144peg-v002-e06decb3-resin.webp",
