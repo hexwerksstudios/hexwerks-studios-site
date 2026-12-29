@@ -218,6 +218,56 @@ const renders={
     "144mag": "/images/wwii/catalog/nakajima-b5n2-kate-144mag-v003-05d4f6e3-resin.webp",
     "144peg": "/images/wwii/catalog/nakajima-b5n2-kate-144peg-v003-7e3f5e92-resin.webp",
     "200mag": "/images/wwii/catalog/nakajima-b5n2-kate-200mag-v003-bf956777-resin.webp"
+  },
+  "m45": {
+    "144peg": "/images/wwii/catalog/bell-p-39d-airacobra-144peg-v002-e7aeb6a4-resin.webp",
+    "144mag": "/images/wwii/catalog/bell-p-39d-airacobra-144mag-v002-b6cabd3a-resin.webp",
+    "200mag": "/images/wwii/catalog/bell-p-39d-airacobra-200mag-v002-decac16b-resin.webp"
+  },
+  "m46": {
+    "144peg": "/images/wwii/catalog/brewster-f2a-3-buffalo-144peg-v002-7b555141-resin.webp",
+    "144mag": "/images/wwii/catalog/brewster-f2a-3-buffalo-144mag-v002-01c23c0c-resin.webp",
+    "200mag": "/images/wwii/catalog/brewster-f2a-3-buffalo-200mag-v002-3ecddc2b-resin.webp"
+  },
+  "m47": {
+    "144peg": "/images/wwii/catalog/curtiss-sb2c-4-helldiver-144peg-v003-2f366f32-resin.webp",
+    "144mag": "/images/wwii/catalog/curtiss-sb2c-4-helldiver-144mag-v003-fcd10a4b-resin.webp",
+    "200mag": "/images/wwii/catalog/curtiss-sb2c-4-helldiver-200mag-v003-718356c5-resin.webp"
+  },
+  "m48": {
+    "144peg": "/images/wwii/catalog/douglas-tbd-1-devastator-144peg-v002-4c2082a4-resin.webp",
+    "144mag": "/images/wwii/catalog/douglas-tbd-1-devastator-144mag-v002-78b79e71-resin.webp",
+    "200mag": "/images/wwii/catalog/douglas-tbd-1-devastator-200mag-v002-e26bbff1-resin.webp"
+  },
+  "m49": {
+    "144peg": "/images/wwii/catalog/kawanishi-n1k2-j-shiden-kai-144peg-v002-e06decb3-resin.webp",
+    "144mag": "/images/wwii/catalog/kawanishi-n1k2-j-shiden-kai-144mag-v002-77af3dda-resin.webp",
+    "200mag": "/images/wwii/catalog/kawanishi-n1k2-j-shiden-kai-200mag-v002-32c09ded-resin.webp"
+  },
+  "m50": {
+    "144peg": "/images/wwii/catalog/mitsubishi-a6m5-model-52-zero-144peg-v002-4613b285-resin.webp",
+    "144mag": "/images/wwii/catalog/mitsubishi-a6m5-model-52-zero-144mag-v002-6fb10223-resin.webp",
+    "200mag": "/images/wwii/catalog/mitsubishi-a6m5-model-52-zero-200mag-v002-f0a705bd-resin.webp"
+  },
+  "m51": {
+    "144peg": "/images/wwii/catalog/mitsubishi-j2m3-raiden-jack-144peg-v002-587fb310-resin.webp",
+    "144mag": "/images/wwii/catalog/mitsubishi-j2m3-raiden-jack-144mag-v002-d29031b5-resin.webp",
+    "200mag": "/images/wwii/catalog/mitsubishi-j2m3-raiden-jack-200mag-v002-2ed0d893-resin.webp"
+  },
+  "m52": {
+    "144peg": "/images/wwii/catalog/nakajima-ki-44-ii-shoki-tojo-144peg-v002-9e241f77-resin.webp",
+    "144mag": "/images/wwii/catalog/nakajima-ki-44-ii-shoki-tojo-144mag-v002-f1d73c62-resin.webp",
+    "200mag": "/images/wwii/catalog/nakajima-ki-44-ii-shoki-tojo-200mag-v002-18178f27-resin.webp"
+  },
+  "m53": {
+    "144peg": "/images/wwii/catalog/nakajima-ki-84-ia-hayate-144peg-v002-3be9c539-resin.webp",
+    "144mag": "/images/wwii/catalog/nakajima-ki-84-ia-hayate-144mag-v002-9a98ebf6-resin.webp",
+    "200mag": "/images/wwii/catalog/nakajima-ki-84-ia-hayate-200mag-v002-dd628d0f-resin.webp"
+  },
+  "m54": {
+    "144peg": "/images/wwii/catalog/yokosuka-d4y1-suisei-judy-144peg-v002-d69e0aed-resin.webp",
+    "144mag": "/images/wwii/catalog/yokosuka-d4y1-suisei-judy-144mag-v002-c182265e-resin.webp",
+    "200mag": "/images/wwii/catalog/yokosuka-d4y1-suisei-judy-200mag-v002-d76d6b90-resin.webp"
   }
 };
 const search=document.querySelector("#search"), sel=document.querySelector("#variant"), cards=[...document.querySelectorAll(".range-model")], groups=[...document.querySelectorAll(".range-faction")];
