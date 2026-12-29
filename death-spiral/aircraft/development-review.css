@@ -1,0 +1,19 @@
+
+/* Temporary review marking: only explicitly selected WWII-independent WWI entries. */
+.hangar-card.development-review .hangar-render,
+body.development-review .viewer { position:relative; overflow:hidden; isolation:isolate; }
+.hangar-card.development-review .hangar-render img,
+body.development-review .viewer img { filter:blur(3px) brightness(.58); }
+.development-review-banner {
+  position:absolute; z-index:3; top:50%; left:-4%; width:108%;
+  transform:translateY(-50%) rotate(-8deg); pointer-events:none;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background:#752e28; color:#fff4e4; border-block:2px solid #d59069;
+  min-height:26%; padding:5px 4px; box-shadow:0 3px 15px #0009;
+  font:800 clamp(.75rem,2.1vw,1.35rem)/1.1 system-ui,sans-serif;
+  letter-spacing:.055em; text-align:center; white-space:nowrap;
+}
+.development-review-banner small { display:block; font-size:.55em; font-weight:700; letter-spacing:.15em; margin-top:.35em; }
+body.development-review .development-review-banner { font-size:clamp(1rem,3.2vw,1.9rem); }
+.review-notice { border-left:3px solid #d59069; background:#181311; color:#f2e6d5; padding:12px 16px; margin:10px 0 20px; font-size:.95rem; }
+@media(max-width:420px){.hangar-card.development-review .development-review-banner{font-size:.68rem;letter-spacing:.025em}.development-review-banner small{font-size:.60em;letter-spacing:.07em}}
