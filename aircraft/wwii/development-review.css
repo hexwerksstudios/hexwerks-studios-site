@@ -1,0 +1,4 @@
+
+.range-model.development-review .range-dossier-render { display:block;position:relative;overflow:hidden;isolation:isolate; }
+.range-model.development-review .range-dossier-render img { filter:blur(3px) brightness(.58); }
+@media(max-width:420px){.range-model.development-review .development-review-banner{font-size:.68rem;letter-spacing:.025em}}
